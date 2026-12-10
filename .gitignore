@@ -1,0 +1,53 @@
+# ================= macOS 系统垃圾文件 =================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ================= Python 缓存与虚拟环境 =================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# ================= Jupyter Notebook 临时检查点 =================
+.ipynb_checkpoints/
+
+# ================= 科学计算与深度学习大文件（避免仓库膨胀） =================
+# 模型权重与训练检查点
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# 大型仿真数据集与结果输出
+*.npz
+*.npy
+*.mat
+*.vtk
+*.vtu
+outputs/
+results/
+logs/
+wandb/
+
+# ================= 常见编辑器 / IDE 配置 =================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================= Vim 临时文件 =================
+*.swp
+*.swo
+*.swn
+*~
+.*.un~
+.netrwhist
+Session.vim
